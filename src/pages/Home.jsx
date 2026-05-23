@@ -2,7 +2,7 @@ import React, { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { getCategories, getEquipment, getFeedbacks } from "../services/api";
 
-const BACKEND = "http://localhost:8000";
+const BACKEND = "https://equipment-backend-top5.onrender.com";
 
 export default function Home() {
   const [categories, setCategories] = useState([]);
