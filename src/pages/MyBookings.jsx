@@ -291,12 +291,12 @@ export default function MyBookings() {
                     transition: "all .2s",
                   }}
                   onMouseEnter={(e) =>
-                    (e.currentTarget.style.boxShadow =
-                      "0 8px 24px rgba(251,163,28,.12)")
+                  (e.currentTarget.style.boxShadow =
+                    "0 8px 24px rgba(251,163,28,.12)")
                   }
                   onMouseLeave={(e) =>
-                    (e.currentTarget.style.boxShadow =
-                      "0 4px 16px rgba(0,0,0,.05)")
+                  (e.currentTarget.style.boxShadow =
+                    "0 4px 16px rgba(0,0,0,.05)")
                   }
                 >
                   <div className="row g-4 align-items-start">
